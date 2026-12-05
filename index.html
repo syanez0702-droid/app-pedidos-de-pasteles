@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F4EDE4">
+  <meta name="description" content="Elige tu pastel favorito de MAGIA y organiza tu pedido para recibirlo en casa.">
+  <title>MAGIA | Pedidos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="MAGIA, inicio">MAGIA<span class="brand-dot">.</span></a>
+    <span class="header-note">Pastelería · Quito</span>
+  </header>
+
+  <main id="inicio">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">PEQUEÑOS MOMENTOS, GRANDES EMOCIONES</p>
+        <h1 id="hero-title">Compartir con tus <em>seres amados.</em></h1>
+        <p class="hero-description">Un pastel puede convertir cualquier día en un recuerdo especial. Elige el tuyo y coordinamos la entrega por WhatsApp.</p>
+        <a class="text-link" href="#catalogo">Explorar pasteles <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="hero-image-wrap">
+        <img class="hero-image" src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=1100&q=85" alt="Pastel decorado para compartir" fetchpriority="high">
+        <span class="image-note">Hecho para compartir</span>
+      </div>
+    </section>
+
+    <section class="catalog-section section-wrap" id="catalogo" aria-labelledby="catalog-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">UNA DULCE ELECCIÓN</p>
+          <h2 id="catalog-title">Nuestros pasteles</h2>
+        </div>
+        <p class="section-intro">Escoge tus favoritos y arma tu pedido a tu ritmo.</p>
+      </div>
+      <div id="product-list" class="product-grid" aria-live="polite"></div>
+      <p class="demo-note"><span aria-hidden="true">✳</span> Catálogo de demostración: productos, fotos y precios referenciales que deben reemplazarse por los de MAGIA.</p>
+    </section>
+
+    <section class="order-section" id="pedido" aria-labelledby="order-title">
+      <div class="order-layout section-wrap">
+        <div class="order-intro">
+          <p class="eyebrow">TU MOMENTO ESPECIAL</p>
+          <h2 id="order-title">Preparemos tu pedido.</h2>
+          <p>Selecciona el día en que te gustaría recibirlo. Confirmaremos disponibilidad y detalles de entrega contigo por WhatsApp.</p>
+          <div class="delivery-note">
+            <span class="delivery-icon" aria-hidden="true">⌂</span>
+            <span><strong>Entrega a domicilio</strong><br>Coordinamos cobertura y costo por WhatsApp.</span>
+          </div>
+        </div>
+
+        <div class="order-card">
+          <div class="field-group">
+            <label for="delivery-date">¿Para qué día lo necesitas?</label>
+            <input id="delivery-date" type="date" required>
+            <small>La fecha es una solicitud y está sujeta a confirmación.</small>
+          </div>
+
+          <div class="summary-heading">
+            <h3>Tu selección</h3>
+            <span id="item-count" class="item-count">0 productos</span>
+          </div>
+          <div id="order-items" class="order-items">
+            <p class="empty-state">Todavía no agregas productos. Explora nuestros pasteles para comenzar.</p>
+          </div>
+
+          <div class="total-row">
+            <span>Total estimado</span>
+            <strong id="order-total">$0,00</strong>
+          </div>
+          <p class="total-disclaimer">El total no incluye el costo de envío. Lo confirmaremos contigo antes de aceptar el pedido.</p>
+          <button id="whatsapp-button" class="whatsapp-button" type="button" disabled>
+            <span class="whatsapp-icon" aria-hidden="true">◉</span>
+            Hacer mi pedido por WhatsApp
+            <span aria-hidden="true">↗</span>
+          </button>
+          <p class="confirmation-note">Tu pedido no queda confirmado hasta que MAGIA verifique disponibilidad y coordine contigo.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#inicio">MAGIA<span class="brand-dot">.</span></a>
+    <p>Compartir con tus seres amados.</p>
+    <span>Pastelería · Quito, Ecuador</span>
+  </footer>
+</body>
+</html>
